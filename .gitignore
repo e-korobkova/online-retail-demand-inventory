@@ -1,0 +1,7 @@
+data/
+*.db
+*.csv
+*.xlsx
+*.pages
+__pycache__/
+.DS_Store
